@@ -1,1 +1,1 @@
-print("vvce clg hai mers)
+print("vvce clg hai mera")
