@@ -1,3 +1,4 @@
+def shwee(a,b):
 def shrey(a,b):
     sum=a+b
     print("sum:git add",sum)
